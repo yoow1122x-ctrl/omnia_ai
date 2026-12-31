@@ -1,0 +1,51 @@
+{
+  "name": "omnia-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3010",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test src/lib/ai/image-generation-errors.test.mjs src/lib/ai/modes.test.mjs src/lib/web-builder/generation-response.test.mjs src/lib/admin-policy.test.mjs src/lib/admin-data.test.mjs src/lib/account-data.test.mjs src/lib/account-tombstones.test.mjs src/lib/workspace-project-store.test.mjs src/lib/workspace-document-store.test.mjs src/lib/library-file-store.test.mjs src/lib/research.test.mjs src/lib/research-store.test.mjs src/lib/data-analysis.test.mjs src/lib/data-analysis-store.test.mjs src/lib/presentation-store.test.mjs src/lib/presentation-export.test.mjs src/lib/automation-store.test.mjs"
+  },
+  "dependencies": {
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-html": "^6.4.12",
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@google/genai": "^3.9.0",
+    "@uiw/react-codemirror": "^4.25.16",
+    "better-sqlite3": "^13.2.0",
+    "esbuild": "^0.28.2",
+    "framer-motion": "^12.23.12",
+    "jszip": "^3.10.2",
+    "lucide-react": "^0.468.0",
+    "mammoth": "^1.13.1",
+    "next": "^15.5.9",
+    "next-auth": "^5.0.0-beta.32",
+    "pdf-parse": "^1.1.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1",
+    "xlsx": "^0.18.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.18.6",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "eslint": "^9.36.0",
+    "eslint-config-next": "^15.5.9",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2"
+  },
+  "overrides": {
+    "postcss": "^8.5.35"
+  }
+}
